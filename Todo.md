@@ -1,0 +1,5 @@
+* Make sure that running inversions with new script taking lambda & number of iterations as input works properly
+* Take smallest mesh resolution as an input to the initialize script and coarsen appropriately where the ice is slow.
+* Get the error of the final inversion from Elmer's output
+* Write a script to run several inversions with different regularization parameters and collect the errors to generate the L-curve plot.
+* Write a script to run several inversions with different mesh resolutions.
